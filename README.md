@@ -58,6 +58,3 @@ Keep `breast_cancer_data.csv` in the same folder as the notebook. In Colab, uplo
 
 This is a learning project and is not for medical diagnosis.
 
-## Author
-
-Harsha K P ([harshapradeepan](https://github.com/harshapradeepan))
